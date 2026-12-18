@@ -8,6 +8,7 @@
 | `/propiedades` | Listado. Los filtros van en la query: `?ubicacion=veracruz&tipo=casa` | `propiedades.html` |
 | `/propiedades/76-departamento-en-jardines-de-virginia` | Detalle (`id-slug`) | `propiedad-detalle.html` |
 | `/aviso-de-privacidad` | Aviso de privacidad | `privacidad.html` |
+| `/envivo` | Evento en vivo, destino de los anuncios (temporal: no va en el menú ni en el sitemap) | `envivo.html` |
 | `/robots.txt`, `/sitemap.xml` | Para buscadores (se generan solos) | `server.js` |
 | `/admin` | Panel de administración | `public/admin-login.html` |
 

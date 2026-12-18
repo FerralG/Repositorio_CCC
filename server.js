@@ -127,9 +127,11 @@ app.use("/PagVL", express.static(PAGINAS_PUBLICAS, { index: false, extensions: f
 //    /propiedades              -> listado (los filtros van en la query: ?ubicacion=veracruz)
 //    /propiedades/76-mi-casa   -> detalle ("id-slug")
 //    /aviso-de-privacidad      -> aviso de privacidad
+//    /envivo                   -> página del evento en vivo (enlace de los anuncios de Meta)
 app.get("/", (req, res) => res.sendFile(path.join(PAGINAS_PUBLICAS, "index.html")));
 app.get("/propiedades", (req, res) => res.sendFile(path.join(PAGINAS_PUBLICAS, "propiedades.html")));
 app.get("/aviso-de-privacidad", (req, res) => res.sendFile(path.join(PAGINAS_PUBLICAS, "privacidad.html")));
+app.get("/envivo", (req, res) => res.sendFile(path.join(PAGINAS_PUBLICAS, "envivo.html")));
 
 app.get("/propiedades/:idSlug", async (req, res, next) => {
   const id = parseInt(req.params.idSlug, 10); // "76-departamento-x" -> 76
